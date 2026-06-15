@@ -71,6 +71,6 @@ group :test do
 end
 gem "bcrypt", "~> 3.1.7"
 
-gem "ruby_llm", "~> 1.15"
+gem "ruby_llm", "~> 1.16"
 
 gem "tailwindcss-rails", "~> 4.4"
